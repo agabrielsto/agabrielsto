@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Olá, sou Anderson Gabriel 👋
+# Olá, sou Gabriel 👋
 
 **Engenharia de Dados · Big Data · Inteligência Artificial**
 
