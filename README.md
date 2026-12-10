@@ -1,50 +1,44 @@
-<h1 data-importer="text" align="left">Hey 👋 I'm Anderson Gabriel</h1>
 
-###
+<div align="center">
 
-<p data-importer="text" align="left">🎓 Computer science student and data enthusiast  — Brazil<br>📊 Passionate about Data Science, Machine Learning, and Big Data<br>💡 Always exploring how algorithms meet data to solve real-world problems.</p>
+# Olá, sou Anderson Gabriel 👋
 
-###
+**Engenharia de Dados · Big Data · Inteligência Artificial**
 
-<h2 data-importer="text" align="left">🛠️ Tech Stack</h2>
+Desenvolvo pipelines de dados, soluções de armazenamento e automações orientadas a dados.
 
-###
+![Open to Work](https://img.shields.io/badge/OPEN%20TO-OPPORTUNITIES-238636?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-santos-087302244/)
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
 </div>
 
-###
+## 👨‍💻 Sobre mim
 
-<h2 data-importer="text" align="left">🌐 Socials:</h2>
+- Entusiasta de Dados, Big Data e Inteligência Artificial.
+- Foco em Engenharia de Dados e arquitetura de dados.
+- Experiência profissional em Tecnologia da Informação.
+- 📍 Rio de Janeiro, Brasil.
 
-###
+## ⚙️ Engenharia de Dados
 
-<div data-importer="socials" align="left">
-  <a href="https://www.linkedin.com/in/gabriel-santos-087302244/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="33" alt="linkedin logo"  />
-  </a>
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="33" alt="instagram logo"  />
-</div>
+- **Pipelines ETL** — ingestão, transformação e carregamento.
+- **Arquitetura Medallion** — Bronze, Silver e Gold.
+- **Modelagem de dados** — relacional e dimensional.
+- **Qualidade de dados** — validação, deduplicação e testes.
+- **Automação** — integração de dados e processos com Python.
 
-###
+## 🌱 Atualmente explorando
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/agabrielsto/agabrielsto/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/agabrielsto/agabrielsto/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/agabrielsto/agabrielsto/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+Azure Databricks · Big Data · Processamento distribuído · Arquiteturas Lakehouse
 
-###
+## 🛠️ Tecnologias e ferramentas
+
+| Categoria | Tecnologias |
+| :--- | :--- |
+| Linguagens | <img src="https://skillicons.dev/icons?i=python" height="35"/> <img src="https://img.icons8.com/color/48/sql.png" height="35" alt="SQL"/> |
+| Bancos de dados | <img src="https://skillicons.dev/icons?i=postgres,mysql" height="35"/> <img src="https://cdn.simpleicons.org/duckdb" height="35"/> |
+| Cloud & Big Data | <img src="https://skillicons.dev/icons?i=azure" height="35"/> <img src="https://cdn.simpleicons.org/databricks" height="35"/> |
+| Processamento | <img src="https://cdn.simpleicons.org/pandas/white" height="35"/> <img src="https://cdn.simpleicons.org/apacheparquet" height="35"/> |
+| Infraestrutura | <img src="https://skillicons.dev/icons?i=docker,git,githubactions" height="35"/> |
+| Visualização | Power BI |
+| Testes | <img src="https://cdn.simpleicons.org/pytest" height="35"/> |
